@@ -1,0 +1,38 @@
+/** Net-banking lists: 6 quick-pick tiles + a searchable full list (spec §7.4). */
+
+export const POPULAR_BANKS = ["HDFC Bank", "ICICI Bank", "State Bank of India", "Axis Bank", "Kotak Mahindra", "YES Bank"] as const;
+
+export const ALL_BANKS: string[] = [
+  "State Bank of India",
+  "HDFC Bank",
+  "ICICI Bank",
+  "Punjab National Bank",
+  "Axis Bank",
+  "Bank of Baroda",
+  "Canara Bank",
+  "Union Bank of India",
+  "Bank of India",
+  "Indian Bank",
+  "Kotak Mahindra",
+  "IndusInd Bank",
+  "IDBI Bank",
+  "Central Bank of India",
+  "Indian Overseas Bank",
+  "UCO Bank",
+  "Bank of Maharashtra",
+  "Punjab & Sind Bank",
+  "YES Bank",
+  "IDFC First Bank",
+  "Bandhan Bank",
+  "Federal Bank",
+  "South Indian Bank",
+  "Karur Vysya Bank",
+  "City Union Bank",
+  "RBL Bank",
+  "AU Small Finance Bank",
+  "Equitas Small Finance Bank",
+  "Jammu & Kashmir Bank",
+  "Dhanlaxmi Bank",
+  "Tamilnad Mercantile Bank",
+  "Catholic Syrian Bank",
+];
