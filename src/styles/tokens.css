@@ -1,0 +1,72 @@
+/*
+ * Design tokens — the single source of visual truth.
+ * Concept: "Orbital Salvage Co." — mission-poster brutalism on warm paper.
+ * Thick ink outlines, hard offset shadows, stamp labels, mono prices.
+ * Checkout reuses these tokens at a quieter setting (see --shadow-soft).
+ */
+:root {
+  /* colour */
+  --paper: #f6efdd;
+  --paper-2: #fffaf0;
+  --paper-3: #efe4c8;
+  --ink: #1a1712;
+  --ink-2: #3f3a30;
+  --muted: #6b6455; /* ≥4.5:1 on --paper for body copy */
+  --line: #1a1712;
+  --line-soft: #cfc4a6;
+  --accent: #ff4a1c; /* signal orange — loud, rare */
+  --accent-ink: #b62f08; /* darker orange for text on paper (contrast) */
+  --lime: #c8e64a;
+  --sky: #9fd9e8;
+  --sun: #ffc53d;
+  --good: #1e7a46; /* savings / success text on paper */
+  --good-bg: #e2f2df;
+  --bad: #b3261e;
+  --bad-bg: #fdecea;
+  --focus: #ff4a1c;
+
+  /* type */
+  --font-display: var(--font-next-display), "Bricolage Grotesque", system-ui, sans-serif;
+  --font-mono: var(--font-next-mono), "JetBrains Mono", ui-monospace, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.5rem, 3vw, 2rem);
+  --text-hero: clamp(2.6rem, 8vw, 5.2rem);
+
+  /* space — 4px scale */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px;
+  --s6: 24px; --s8: 32px; --s10: 40px; --s12: 48px; --s16: 64px;
+
+  /* shape + line */
+  --radius-s: 3px;
+  --radius-m: 6px;
+  --radius-l: 12px;
+  --bw: 2px; /* brutalist border width */
+  --bw-thin: 1px;
+
+  /* shadow — hard offset for listing/bag, soft for checkout calm */
+  --shadow-hard: 5px 5px 0 var(--ink);
+  --shadow-hard-sm: 3px 3px 0 var(--ink);
+  --shadow-hard-lg: 8px 8px 0 var(--ink);
+  --shadow-soft: 0 10px 30px rgb(26 23 18 / 0.10);
+  --shadow-sheet: 0 -8px 0 rgb(26 23 18 / 0.9);
+
+  /* motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 140ms;
+  --dur-med: 260ms;
+  --dur-slow: 420ms;
+
+  /* layout */
+  --header-h: 64px;
+  --footer-h: 38px;
+  --maxw: 1280px;
+  --z-header: 40;
+  --z-footer: 50;
+  --z-sheet: 80;
+  --z-toast: 90;
+}

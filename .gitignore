@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+coverage/
+# The original assignment PDF stays local — the spec text lives in AGENTS.md
+Quickeee Engineering Assignment.pdf
